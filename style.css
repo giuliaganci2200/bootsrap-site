@@ -1,0 +1,137 @@
+:root {
+    --nova-primary: #6D4AE6;
+    --nova-primary-hover: #5835D4;
+    --nova-primary-rgb: 109, 74, 230;
+    --nova-accent-soft: #B7A3FF;
+    --nova-surface-tint: #F3EFFF;
+    --nova-dark: #211D50;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar-dark .nav-link {
+    color: rgba(255, 255, 255, 0.72);
+    transition: color 0.2s ease;
+}
+
+.navbar-dark .nav-link:hover,
+.navbar-dark .nav-link:focus-visible,
+.navbar-dark .nav-link.active {
+    color: #ffffff;
+}
+
+/* Primary Brand Button (WCAG AA compliant contrast >= 4.5:1) */
+.btn-nova {
+    background-color: var(--nova-primary);
+    border-color: var(--nova-primary);
+    color: #ffffff;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-nova:hover,
+.btn-nova:focus-visible {
+    background-color: var(--nova-primary-hover);
+    border-color: var(--nova-primary-hover);
+    color: #ffffff;
+    box-shadow: 0 0 0 0.25rem rgba(var(--nova-primary-rgb), 0.25);
+}
+
+.btn-nova:active {
+    background-color: #4A2BB8;
+    border-color: #4A2BB8;
+    color: #ffffff;
+    transform: translateY(1px);
+}
+
+.btn-outline-nova {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.35);
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-outline-nova:hover,
+.btn-outline-nova:focus-visible {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+/* Typography & Accents */
+.nova-gradient-text {
+    background: linear-gradient(90deg, #B7A3FF 0%, #8E6BFF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.nova-eyebrow {
+    color: var(--nova-primary);
+    letter-spacing: 0.08em;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.nova-icon-accent {
+    color: var(--nova-primary);
+}
+
+/* Feature & Highlight Cards */
+.nova-highlights-section {
+    background-color: var(--nova-surface-tint);
+}
+
+.nova-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nova-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(33, 29, 80, 0.1);
+}
+
+.nova-card-visual {
+    height: 160px;
+    background: linear-gradient(135deg, var(--nova-dark) 0%, var(--nova-primary) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+/* FAQ Accordion */
+.nova-accordion .accordion-item {
+    border: 1px solid rgba(var(--nova-primary-rgb), 0.18);
+    border-radius: 0.75rem !important;
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+}
+
+.nova-accordion .accordion-button {
+    background-color: #ffffff;
+    color: var(--nova-dark);
+    font-weight: 600;
+}
+
+.nova-accordion .accordion-button:not(.collapsed) {
+    background-color: var(--nova-surface-tint);
+    color: var(--nova-primary);
+    box-shadow: none;
+}
+
+.nova-accordion .accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(var(--nova-primary-rgb), 0.2);
+}
+
+/* Footer */
+.nova-footer {
+    background-color: var(--nova-dark);
+}
