@@ -2,7 +2,6 @@
     --nova-primary: #6D4AE6;
     --nova-primary-hover: #5835D4;
     --nova-primary-rgb: 109, 74, 230;
-    --nova-accent-soft: #B7A3FF;
     --nova-surface-tint: #F3EFFF;
     --nova-dark: #211D50;
 }
@@ -22,59 +21,43 @@ html {
     }
 }
 
-/* Navbar */
-.navbar-dark .nav-link {
-    color: rgba(255, 255, 255, 0.72);
-    transition: color 0.2s ease;
+/* Navbar (Bootstrap 5.3 CSS variables) */
+.navbar-dark {
+    --bs-navbar-color: rgba(255, 255, 255, 0.72);
+    --bs-navbar-hover-color: #ffffff;
+    --bs-navbar-active-color: #ffffff;
 }
 
-.navbar-dark .nav-link:hover,
-.navbar-dark .nav-link:focus-visible,
-.navbar-dark .nav-link.active {
-    color: #ffffff;
-}
-
-/* Primary Brand Button (WCAG AA compliant contrast >= 4.5:1) */
+/* Brand Buttons (Bootstrap 5.3 CSS variables, WCAG AA contrast >= 4.5:1) */
 .btn-nova {
-    background-color: var(--nova-primary);
-    border-color: var(--nova-primary);
-    color: #ffffff;
-    border-radius: 0.5rem;
-    font-weight: 500;
-    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
-}
-
-.btn-nova:hover,
-.btn-nova:focus-visible {
-    background-color: var(--nova-primary-hover);
-    border-color: var(--nova-primary-hover);
-    color: #ffffff;
-    box-shadow: 0 0 0 0.25rem rgba(var(--nova-primary-rgb), 0.25);
-}
-
-.btn-nova:active {
-    background-color: #4A2BB8;
-    border-color: #4A2BB8;
-    color: #ffffff;
-    transform: translateY(1px);
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--nova-primary);
+    --bs-btn-border-color: var(--nova-primary);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: var(--nova-primary-hover);
+    --bs-btn-hover-border-color: var(--nova-primary-hover);
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #4A2BB8;
+    --bs-btn-active-border-color: #4A2BB8;
+    --bs-btn-focus-shadow-rgb: var(--nova-primary-rgb);
+    --bs-btn-border-radius: 0.5rem;
+    --bs-btn-font-weight: 500;
 }
 
 .btn-outline-nova {
-    color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.35);
-    border-radius: 0.5rem;
-    font-weight: 500;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
+    --bs-btn-color: #ffffff;
+    --bs-btn-border-color: rgba(255, 255, 255, 0.35);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: rgba(255, 255, 255, 0.1);
+    --bs-btn-hover-border-color: #ffffff;
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: rgba(255, 255, 255, 0.15);
+    --bs-btn-active-border-color: #ffffff;
+    --bs-btn-border-radius: 0.5rem;
+    --bs-btn-font-weight: 500;
 }
 
-.btn-outline-nova:hover,
-.btn-outline-nova:focus-visible {
-    background-color: rgba(255, 255, 255, 0.1);
-    border-color: #ffffff;
-    color: #ffffff;
-}
-
-/* Typography & Accents */
+/* Typography & Surfaces */
 .nova-gradient-text {
     background: linear-gradient(90deg, #B7A3FF 0%, #8E6BFF 100%);
     -webkit-background-clip: text;
@@ -93,11 +76,15 @@ html {
     color: var(--nova-primary);
 }
 
-/* Feature & Highlight Cards */
 .nova-highlights-section {
     background-color: var(--nova-surface-tint);
 }
 
+.bg-nova-dark {
+    background-color: var(--nova-dark);
+}
+
+/* Feature Cards */
 .nova-card {
     border-radius: 1rem;
     overflow: hidden;
@@ -127,22 +114,10 @@ html {
 }
 
 .nova-accordion .accordion-button {
-    background-color: #ffffff;
-    color: var(--nova-dark);
+    --bs-accordion-btn-bg: #ffffff;
+    --bs-accordion-btn-color: var(--nova-dark);
+    --bs-accordion-active-bg: var(--nova-surface-tint);
+    --bs-accordion-active-color: var(--nova-primary);
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(var(--nova-primary-rgb), 0.2);
     font-weight: 600;
-}
-
-.nova-accordion .accordion-button:not(.collapsed) {
-    background-color: var(--nova-surface-tint);
-    color: var(--nova-primary);
-    box-shadow: none;
-}
-
-.nova-accordion .accordion-button:focus {
-    box-shadow: 0 0 0 0.2rem rgba(var(--nova-primary-rgb), 0.2);
-}
-
-/* Footer */
-.nova-footer {
-    background-color: var(--nova-dark);
 }
