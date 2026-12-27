@@ -9,6 +9,17 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+}
+
+.hero-preview {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .hero-preview {
+        width: 75%;
+    }
 }
 
 /* Navbar */
